@@ -1,0 +1,202 @@
+/* ESTILO PERSONALIZADO - KON-TIKI (Bootstrap compatible) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #e6f2ff 0%, #f9f9f9 100%);
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+.navbar {
+    background: linear-gradient(red) !important;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    
+}
+.navbar-brand {
+     font-weight: bold; 
+     letter-spacing: 1px;
+      text-transform: uppercase; }
+.nav-link { 
+    color: #ffffff !important;
+     font-weight: 500;
+      transition: all 0.3s ease; }
+.nav-link:hover { color: #ffe082 !important; }
+.hero {
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    position: relative;
+    border-radius: 0;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 77, 102, 0.55);
+}
+.hero h1, .hero p { 
+    position: relative;
+     z-index: 2; 
+     font-family: 'Times New Roman', Times, serif;
+}
+.hero h1 { 
+    font-size: 3em; 
+    font-weight: 700;
+     letter-spacing: 1px; }
+section {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    margin: 50px auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+    max-width: 1100px;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10 px 0;
+}
+
+section:hover { 
+    transform: translateY(-3px);
+     box-shadow: 0 6px 18px rgba(0,0,0,0.15); }
+section h2 {
+    color: #004d66;
+    border-bottom: 3px solid #00a0dc;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+img { 
+    max-width: 50%; 
+    height: auto; 
+    border-radius: 10px; 
+    margin: 20px 0; 
+    box-shadow: 0 2px 8px rgba(#005999, #00a0dc); 
+    background-size: auto;
+    align-items: center;
+    display: block;
+    margin: 0 auto;
+}
+.mi_imagen {
+    width: 600px;
+    height: auto;
+    border-radius: 15px;
+    border: 3px solid yellow;
+    margin: 20px;
+    align-items: center;
+    justify-content: center;
+    display: block;
+    border-radius: 300px;
+    margin: 0 auto;
+
+}
+
+.img_fluid {
+    width: 3000px;
+    height: auto;
+    border-radius: 15px;
+    border: 3px solid yellow;
+    margin: 20px;
+    align-items: center;
+    justify-content: center;
+    display: block;
+    border-radius: 300px;
+    margin: 0 auto;
+
+}
+
+.table { 
+    background-color: #fdfdfd; 
+    border-radius: 10px; 
+    overflow: hidden;
+    border: 1px solid red;
+ }
+.table thead { 
+    background: #007bb8; 
+    color: white;
+   
+ }
+.table th, .table td { 
+    padding: 12px; 
+    text-align: center; 
+    vertical-align: middle; 
+    border: 3px solid black;
+}
+
+.list-group-item {
+     border: none;
+      background: #e6f7ff;
+      margin-bottom: 8px; 
+      border-radius: 6px; 
+      transition: 0.3s; }
+.list-group-item:hover { 
+    background: #cdeeff;
+     transform: translateX(5px); }
+.list-group-item a { 
+    color: #005999;
+     font-weight: 500;
+      text-decoration: none; }
+.list-group-item a:hover {
+     color: #00334d; 
+     text-decoration: underline; }
+footer { 
+    background: linear-gradient(90deg, #004d80, #007bb8); 
+    color: white;
+     text-align: center;
+      padding: 20px 0;
+       margin-top: 50px; 
+       font-size: 0.95em; 
+       letter-spacing: 0.5px;
+     }
+.mb_hoy {
+
+    align-items: center;
+    justify-content: center;
+    display: block;
+    border-radius: 300px;
+    margin: 0 auto;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    border: #005999;
+    box-shadow: 0 0 10px fuchsia;
+}
+h3, h4 {
+     color: #006994;
+      margin-top: 25px; }
+p { 
+    text-align: justify;
+ }
+
+@media (max-width: 768px) {
+    .hero { padding: 60px 15px; }
+    .hero h1 { font-size: 2.2em; }
+    section { padding: 25px; }
+    .table { font-size: 0.9em; }
+}
+
+/*Tablet*/
+@media only screen and (min-width: 800px){
+    section {
+        flex-direction: row;
+    }   
+    .post
+    {
+        flex-basis: 100%;
+    }
+}
+/*Laptop*/
+@media only screen and (min-width: 1200px){
+    section {
+        flex-direction: row;
+    }   
+    .post
+    {
+        flex-basis: 0%;
+    }
+}
